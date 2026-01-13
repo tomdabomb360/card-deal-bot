@@ -1,7 +1,10 @@
+# Your Discord webhook
 DISCORD_WEBHOOK = "https://discord.com/api/webhooks/1460702275315040509/njaZCwcZ4g-dKyxsX4ZcLAKg0mmPH4Dg0MfYNY09PhjLSOA_VZXfnupGb0HQVvfNF4gj"
 
+# How often to check (in minutes)
 CHECK_INTERVAL_MINUTES = 10
 
+# List of products to watch
 PRODUCTS = [
     # Pokémon Sets
     {"name": "Evolving Skies Booster Box", "keywords": ["evolving skies", "booster box"], "msrp": 129.99},
@@ -21,7 +24,7 @@ PRODUCTS = [
     {"name": "Aquapolis Booster Box", "keywords": ["aquapolis", "booster box"], "msrp": 79.99},
     {"name": "Expedition Booster Box", "keywords": ["expedition", "booster box"], "msrp": 79.99},
 
-    # Baseball Hobby Boxes (example)
+    # Baseball Hobby Boxes (examples)
     {"name": "Topps Chrome Baseball Hobby Box", "keywords": ["topps chrome", "baseball", "hobby box"], "msrp": 144.99},
     {"name": "Bowman Chrome Baseball Hobby Box", "keywords": ["bowman chrome", "baseball", "hobby box"], "msrp": 129.99},
 ]
